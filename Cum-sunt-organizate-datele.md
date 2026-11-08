@@ -1,0 +1,191 @@
+# Schema v0.1: cum sunt organizate datele
+
+Ghid pentru cine adaugă sau corectează date.
+
+## Comenzi
+
+```bash
+npm install
+```
+
+```bash
+npm run check
+```
+
+`npm run check` verifică tipurile uneltelor, rulează testele și validează tot folderul `data/`. Separat:
+
+| Comandă | Ce face |
+|---|---|
+| `npm run validate` | validează `data/` (schema, apoi regulile dintre fișiere); se oprește cu cod 1 dacă există erori |
+| `npm run format` | rescrie fișierele în formatul canonic: JSON cu 2 spații, LF, Unicode NFC, ș/ț cu virgulă în fișierele românești |
+| `npm test` | testează validatorul |
+
+Cerință: Node 24 sau mai nou (Node rulează direct fișierele TypeScript din `tools/`, fără compilare).
+
+În VS Code, `.vscode/settings.json` leagă fiecare fișier de schema lui, deci editorul arată erorile și completează câmpurile pe măsură ce scrii.
+
+## Structura folderului `data/`
+
+```text
+data/
+├─ persons/<id>.json              persoane sfinte (sfinți, Maica Domnului, îngeri)
+├─ groups/<id>.json               grupuri (mucenici, familii, sobor)
+├─ commemorations/<id>.json       pomeniri: praznice, zile de sfinți, aduceri de moaște, icoane, evenimente
+├─ places/<id>.json               locuri
+├─ icons/<id>.json                icoane făcătoare de minuni
+├─ hymns/<id>.json                imne (tropar, condac …)
+├─ sources/<id>.json              surse bibliografice
+├─ media/<id>.json                imagini, înregistrări
+├─ traditions/<id>/
+│  ├─ tradition.json              Biserica: calendar, pascalie, legenda semnelor
+│  ├─ menaion/MM/DD.json          pomenirile cu dată fixă, în ordinea din calendar
+│  ├─ movable.json                pomenirile mobile + regulile de mutare
+│  ├─ observances.json            zile libere, zile naționale, aniversări
+│  └─ overrides/<an>.json         fapte din calendarul oficial pe un an (corecții și teste)
+└─ i18n/<limbă>/
+   ├─ vocab.json                  etichetele tuturor codurilor
+   ├─ <colecție>/<id>.json        nume și texte (persons, groups, commemorations, places, icons, hymns, media)
+   ├─ <colecție>/<id>.md          text lung (viața completă), cu antet YAML
+   └─ traditions/<id>.json        numele Bisericii, titlurile oficiale, etichetele semnelor și ale zilelor
+```
+
+Exemple de urmărit: [persons/lazarus-of-galesion.json](https://github.com/OrthodoxProject/orthodox-synaxarion/blob/main/data/persons/lazarus-of-galesion.json), cu [numele în română](https://github.com/OrthodoxProject/orthodox-synaxarion/blob/main/data/i18n/ro/persons/lazarus-of-galesion.json) și [viața](https://github.com/OrthodoxProject/orthodox-synaxarion/blob/main/data/i18n/ro/persons/lazarus-of-galesion.md); [calendarul BOR pe 7 noiembrie](https://github.com/OrthodoxProject/orthodox-synaxarion/blob/main/data/traditions/romanian/menaion/11/07.json).
+
+## Convenții
+
+- **Straturi**: fișierele din afara `i18n/` nu conțin text de afișat, doar coduri, date, numere, ID-uri și URL-uri. Orice text pentru cititor stă în `i18n/<limbă>/`.
+- **ID-uri**: litere mici, cifre și cratimă, în engleză (`nicholas-of-myra`). Cratima dublă separă o parte a aceleiași entități (`nicholas-of-myra--translation-of-relics`). Un ID publicat nu se mai schimbă; dacă trebuie, vechiul ID trece în `aliases`.
+- **Coduri** de vocabular: litere mici și underscore (`great_martyr`, `gospel_book`). Fiecare cod are etichetă în `i18n/<limbă>/vocab.json`, sub cheia `<spațiu>.<cod>` (ex. `holiness_type.great_martyr`).
+- **Referințe**: cu prefixul tipului: `person:`, `group:`, `comm:`, `place:`, `icon:`, `hymn:`, `src:`, `media:`. Tradițiile se scriu fără prefix (`romanian`).
+- **O singură direcție**: pomenirea indică persoana (`subjects`), copilul indică părintele (`child_of`). Legăturile inverse (pomenirile unui sfânt, `parent_of`) se calculează.
+- **Cinstirea e pe tradiție**: rezultă din calendarele tradițiilor. `veneration` se completează doar pentru detalii (cinstire locală, de când) sau pentru cinstire fără zi în calendar.
+- **Date istorice**: EDTF. `1053-11-07` (exact), `0968~` (aproximativ), `1053?` (nesigur), `03XX` (secolul IV), `[1714,1716]` (unul dintre ani), `1688/1714` (interval). Adaugă `calendar: julian` sau `gregorian` când ziua contează.
+- **Date bisericești**: luna și ziua din Minei (`11-07`), aceleași pe stil vechi și pe stil nou. Data civilă rezultă din stilul calendaristic al fiecărei tradiții (pe stil vechi, Mineiul e cu 13 zile în urmă în 1900–2099). La copți și etiopieni, luna 13 există.
+- **Lecturi**: cod USFM, apoi capitol:verset. `, ` adaugă versete din același capitol, `; ` începe alt capitol: `GAL 5:22-26; 6:1-2`, `HEB 11:9-10, 32-40`, `JHN 15:17-16:2`. Psalmii urmează numerotarea Septuagintei.
+- **Diacritice**: în română doar *ș ț* cu virgulă dedesubt; `npm run format` le corectează automat.
+- **Surse**: orice persoană, grup și icoană are cel puțin o sursă. Textele copiate (imne, vieți) au nevoie de licență liberă, de domeniu public sau de permisiune; altfel păstrăm doar începutul imnului și un link.
+
+## Regulile de dată
+
+```jsonc
+{ "type": "fixed", "month": 11, "day": 7 }                                   // dată din Minei
+{ "type": "fixed", "month": 2, "day": 29, "non_leap": { "month": 2, "day": 28 } } // 29 februarie
+{ "type": "fixed", "month": 1, "day": 7, "calendar": "coptic" }              // 7 Thout
+{ "type": "pascha", "offset": 7 }                                            // Duminica Tomii
+{ "type": "pentecost_sunday", "n": 2 }                                       // a doua duminică după Rusalii
+{ "type": "weekday_before", "weekday": "saturday", "anchor": "11-08" }       // Moșii de toamnă
+{ "type": "weekday_after", "weekday": "saturday", "anchor": { "pascha": 49 }, "nth": 2 }
+{ "type": "weekday_in_range", "weekday": "sunday", "from": "12-18", "to": "12-24" }
+{ "type": "monthly", "calendar": "coptic", "day": 12 }                       // în fiecare lună coptă
+{ "type": "unspecified", "note": "…" }                                       // doar în ciorne
+```
+
+`date_rule` din pomenire e data obișnuită. Fiecare tradiție o așază în calendarul ei: o pomenire din `menaion/11/07.json` cade la 7 noiembrie în acea tradiție. Dacă o tradiție o pune altundeva intenționat, linia primește `"differs_from_default": true`. Mutările (Sf. Gheorghe în Lunea Luminată) stau în `movable.json`, la `transfers`.
+
+## Calendarul unei tradiții
+
+O linie din calendar are una sau mai multe pomeniri tipărite împreună, plus semnul tradiției:
+
+```json
+{
+  "commemorations": ["comm:john-cassian--repose", "comm:germanus-of-dobruja--repose"],
+  "symbol": "blue-half-parenthesized"
+}
+```
+
+- `symbol` trimite la `symbol_legend` din `tradition.json` (glifa și culoarea). Etichetele semnelor stau în `i18n/<limbă>/traditions/<id>.json`, la `symbols`.
+- Titlul oficial al liniei (ex. *Sf. Cuv. Ioan Casian și Gherman, din Dobrogea*) stă în același fișier de limbă, la `official_titles`, sub cheia primei pomeniri. E un citat: îl păstrăm cum îl tipărește Biserica, cu diacriticele corectate.
+- `overrides/<an>.json` adună fapte din calendarul oficial pe un an (lecturi, glas, voscresnă, post, numărul duminicii, zile libere). Sunt datele de control pentru calculul calendarului.
+
+## Limbi
+
+- Fiecare limbă are fișierele ei: `i18n/ro/...`, `i18n/en/...`, `i18n/sr-Cyrl/...`, `i18n/grc/...`. Codurile urmează BCP 47.
+- O persoană, un grup, un loc, o icoană și o tradiție au nevoie de nume în cel puțin o limbă. Pentru română și engleză (limbile primei versiuni), lipsa e semnalată ca avertisment.
+- Zilele de sfinți (`kind: repose`) își iau titlul din persoană, deci nu au nevoie de fișier de limbă propriu; îl adaugi doar pentru nume populare (`names.folk`, ex. *Sângeorz*, *Никољдан*).
+- `translation.method` spune de unde vine textul: `original` (scris direct în limba respectivă), `human` (tradus de un om) sau `machine` (traducere automată). Textele traduse automat nu se publică până nu ajung la statutul `reviewed`.
+- Formele gramaticale (`names.forms.genitive`, `names.forms.vocative`) servesc la titluri și rugăciuni: *Acatistul Sfântului Ierarh Nicolae*, *Sfinte Ierarhe Nicolae, roagă-te pentru noi*.
+
+## Cum adaugi un sfânt
+
+1. Verifică dacă există deja (caută după nume, inclusiv în `variants`).
+2. Creează `data/persons/<id>.json`: `id`, `kind`, `gender`, `holiness_types`, `sources`, `editorial` (`{ "status": "draft" }`), plus ce știi sigur (date, locuri, moaște).
+3. Creează `data/i18n/ro/persons/<id>.json` cu cel puțin `names.display` și `translation`.
+4. Creează pomenirea `data/commemorations/<id>--repose.json` (`kind: repose`, `subjects`, `date_rule`).
+5. Așază pomenirea în calendarul fiecărei tradiții care o cinstește: `data/traditions/<tradiție>/menaion/MM/DD.json`.
+6. Rulează `npm run format`, apoi `npm run check`, și deschide un PR.
+
+## Ce verifică validatorul
+
+Fiecare problemă are un cod stabil. Erorile opresc CI-ul; avertismentele doar semnalează.
+
+| Cod | Tip | Ce înseamnă |
+|---|---|---|
+| `schema` | eroare | fișierul nu respectă schema (câmp lipsă, valoare greșită, dată EDTF sau referință biblică invalidă) |
+| `json.parse`, `format.non-canonical`, `format.line-endings` | eroare | JSON invalid sau neformatat (rezolvă `npm run format`) |
+| `text.not-nfc`, `text.cedilla` | eroare | Unicode nenormalizat; ş/ţ cu sedilă în română |
+| `path.unexpected`, `path.id-mismatch`, `path.locale-mismatch`, `path.tradition-mismatch`, `path.date-mismatch`, `path.year-mismatch` | eroare | fișier în alt loc decât cel prevăzut, sau conținut care nu se potrivește cu calea |
+| `ref.missing`, `ref.unknown-tradition`, `ref.unknown-symbol` | eroare | trimitere către ceva ce nu există |
+| `alias.conflict`, `relation.self`, `place.cycle` | eroare | ID-uri sau legături incoerente |
+| `person.no-commemoration`, `group.no-commemoration` | eroare | persoană sau grup fără nicio pomenire |
+| `date.invalid`, `rule.unspecified-not-draft` | eroare | zi care nu există în calendarul respectiv; regulă necunoscută într-o înregistrare care nu e ciornă |
+| `calendar.duplicate` | eroare | aceeași pomenire de două ori în calendarul unei tradiții |
+| `group.count-mismatch`, `group.duplicate-member` | eroare | grup cu mai mulți membri decât numărul declarat, sau membru repetat |
+| `i18n.orphan`, `i18n.missing`, `text.orphan` | eroare | fișier de limbă fără înregistrare, înregistrare fără niciun nume, text lung fără fișierul cu nume |
+| `license.text-not-allowed` | eroare | text integral de imn cu licență care nu permite publicarea |
+| `tradition.missing-definition`, `override.*`, `observance.duplicate-id` | eroare | probleme în fișierele unei tradiții |
+| `i18n.missing-locale`, `vocab.missing-label`, `vocab.missing-file` | avertisment | lipsesc texte sau etichete în română ori engleză |
+| `calendar.not-placed`, `calendar.default-date-mismatch`, `calendar.fixed-in-movable`, `calendar.transfer-unplaced` | avertisment | pomenire necuprinsă în niciun calendar, sau așezată altfel decât data ei obișnuită |
+| `rule.leap-day-without-fallback`, `icon.no-commemoration`, `tradition.title-unused`, `tradition.label-*`, `i18n.unknown-writing`, `text.empty` | avertisment | detalii de completat |
+
+## Exemplele din v0.1
+
+Datele din `data/` sunt 17 cazuri-limită alese ca să pună schema la încercare (grupuri de sfinți, 29 februarie, sărbători mobile, mutări, aceeași pomenire în tradiții diferite, sfinți cinstiți într-o singură familie de Biserici), plus Adormirea Maicii Domnului, Sf. Roman Melodul (autorul condacului Nașterii), Sf. Cuv. Gherman din Dobrogea și Sf. Doamnă Maria Brâncoveanu. Pe scurt:
+
+- 28 de persoane, 4 grupuri, 28 de pomeniri, 27 de locuri, o icoană, 2 imne, 9 surse;
+- 8 tradiții: BOR, Patriarhia Ecumenică, Biserica Greciei, Rusia, Serbia (Biserici răsăritene), copți și armeni (Biserici orientale), Biserica Asiriană a Răsăritului;
+- texte în 8 limbi: română, engleză, greacă (modernă și bizantină), rusă, sârbă (chirilică), armeană, arabă.
+
+Titlurile, semnele și lecturile BOR vin din calendarul oficial pe 2026; legăturile OCA și coptice vin din datele orthodox-calendar.
+
+**Toate înregistrările sunt ciorne** (`editorial.status: draft`) și trebuie revizuite înainte de publicare. Ce mai e de verificat e notat în `editorial.notes`.
+
+## Calendarul calculat
+
+```bash
+npm run generate -- --year 2026
+```
+
+Comanda scrie zilele fiecărei tradiții în `build/days/<tradiție>/<an>/<MM-DD>.json`, plus un fișier pe an cu toate zilele. Opțiuni: `--tradition romanian` (se poate repeta), `--from 2025 --to 2030`. Folderul `build/` nu se comite. Forma unei zile e descrisă de [schema/build/day.schema.json](https://github.com/OrthodoxProject/orthodox-synaxarion/blob/main/schema/build/day.schema.json).
+
+| Câmp | Ce conține |
+|---|---|
+| `date`, `weekday` | ziua civilă (calendarul gregorian) |
+| `church_calendar`, `church_date` | stilul tradiției în acea zi și data din Minei (sau data coptă / etiopiană) |
+| `julian_date` | aceeași zi pe stil vechi |
+| `pascha_offset` | zile față de Paștile anului civil (negativ înainte de Paști) |
+| `lines` | rândurile de calendar, cu pomenirile, semnul și rangul; `transferred_from` arată ziua de unde a fost mutat un rând |
+| `ongoing` | perioadele în curs, de ex. ziua 3 din cele 5 ale înainte-prăznuirii |
+| `tone`, `eothinon` | glasul săptămânii și voscresna duminicii (doar la Bisericile răsăritene) |
+| `fasting` | postul zilei, pentru tradițiile cu `fasting_model`, sau din calendarul oficial |
+| `readings` | lecturile proprii ale pomenirilor, sau toate lecturile din calendarul oficial |
+| `observances`, `flags` | zilele libere și celelalte zile din `observances.json`; `flags.public_holiday` |
+| `sunday_after_pentecost`, `notes`, `official` | din `overrides/<an>.json`; `official` arată că ziua conține fapte din calendarul oficial |
+
+Cum calculează motorul (`tools/lib/calendar.ts`, `tools/lib/days.ts`):
+
+- **Data bisericească**: stilul vechi e calendarul iulian; stilul nou e calculat ca gregorian, ceea ce e exact între 1600 și 2799. Înainte de data din `calendar_history`, tradiția folosește stilul vechi; în 1900 diferența dintre stiluri era de 12 zile, apoi de 13.
+- **29 februarie**: în anii nebisecți, rândurile din `menaion/02/29.json` trec la data din `non_leap` a primei pomeniri (implicit 28 februarie).
+- **Paștile**: pascalia iuliană sau gregoriană, după `paschalion`.
+- **Mutări** (`transfers`): perioadele se măsoară în zile față de Paști: săptămâna brânzei −55…−49, Postul Mare −48…−9, Săptămâna Mare −6…−1, Paștile 0, Săptămâna Luminată 1…6, Triodul −70…−1, Penticostarul 0…56. `before_pascha` înseamnă între −70 și −1. Se mută doar rândurile cu dată fixă.
+- **Glasul**: glasul 1 începe în Duminica Tomii și se schimbă duminica, ciclic; de la Florii până în Sâmbăta Luminată nu există glasul săptămânii.
+- **Voscresna**: în duminicile Penticostarului are valori fixe (Toma 1, Mironosițe 3, Slăbănog 4, Samarineancă 7, Orb 8, Sfinții Părinți 10); de la Duminica Tuturor Sfinților ciclul de 11 începe cu 1. Floriile, Paștile și Rusaliile nu au voscresnă.
+- **Postul** (`fasting_model: "romanian"`): perioadele de post, miercurea și vinerea, harțile și câteva dezlegări fixe (Bunavestire, Florii, Schimbarea la Față, Intrarea în biserică, Sf. Nicolae). Celelalte dezlegări de la praznice vin din calendarul oficial.
+- **Calendarul oficial** (`overrides/<an>.json`) are întâietate. `npm run generate` arată zilele în care glasul, voscresna sau postul calculate diferă de el, iar testele cer să nu existe diferențe pentru 2026.
+- Pomenirile cu regula `unspecified` nu apar în zile; comanda le numără separat.
+
+## Limitări
+
+- postul urmează doar modelul românesc, simplificat; celelalte tradiții primesc postul doar din calendarul oficial;
+- lecturile zilei (ciclul Apostolului și al Evangheliei) și numerotarea duminicilor după Rusalii (saltul lucan) nu se calculează încă; vin doar din calendarul oficial;
+- site-ul, wiki-ul, API-ul și fișierele ICS nu se generează încă;
+- schemele nu au `$id`; se leagă între ele prin căi relative.
