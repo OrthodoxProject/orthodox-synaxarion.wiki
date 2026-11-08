@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3765 | 3765 | 0 | 0 |
-| groups | 353 | 353 | 0 | 0 |
-| commemorations | 4653 | 4653 | 0 | 0 |
+| persons | 3755 | 3755 | 0 | 0 |
+| groups | 356 | 356 | 0 | 0 |
+| commemorations | 4652 | 4652 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,17 +19,17 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3765 | 1554 | 3109 | 0 | 2 | 0 | 1 | 1 | 3 |
-| groups | 353 | 53 | 332 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4653 | 341 | 759 | 0 | 3 | 0 | 0 | 5 | 8 |
+| persons | 3755 | 3659 | 3755 | 0 | 2 | 0 | 1 | 1 | 3 |
+| groups | 356 | 350 | 356 | 0 | 0 | 0 | 0 | 0 | 0 |
+| commemorations | 4652 | 954 | 957 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| icons | 306 | 149 | 216 | 0 | 0 | 0 | 0 | 1 | 0 |
+| icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
-| long texts |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review (not published on the website): 0.
+Machine translations waiting for review, shown on the website with a notice: 4134 (`ro`: 3172 · `en`: 962).
 
 ## Calendars in 2026
 
@@ -38,11 +38,11 @@ Machine translations waiting for review (not published on the website): 0.
 | Armenian Apostolic Church (`armenian`) | `gregorian` | 0 | 146 | 0 | — | 0 of 365 |
 | Assyrian Church of the East (`assyrian`) | `gregorian` | 0 | 0 | 0 | — | 0 of 365 |
 | Coptic Orthodox Church (`coptic`) | `coptic` | 365 | 1 | 0 | — | 365 of 365 |
-| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 354 | 2 | 0 | — | 353 of 365 |
+| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 355 | 2 | 0 | — | 354 of 365 |
 | Church of Greece (`greece`) | `revised_julian` | 0 | 0 | 0 | — | 0 of 365 |
 | Romanian Orthodox Church (`romanian`) | `revised_julian` | 366 | 3 | 6 | 2026 | 365 of 365 |
 | Russian Orthodox Church (`russian`) | `julian` | 366 | 2 | 0 | — | 365 of 365 |
-| Serbian Orthodox Church (`serbian`) | `julian` | 354 | 2 | 0 | — | 353 of 365 |
+| Serbian Orthodox Church (`serbian`) | `julian` | 355 | 2 | 0 | — | 354 of 365 |
 
 ## What is missing
 
@@ -81,8 +81,8 @@ None.
 - `comm:captain-lukianos-who-believed-in-christs-crucifixion-joseph` captain-lukianos-who-believed-in-christs-crucifixion-joseph: `armenian`
 - `comm:captain-st-kornelius-shmavon-christs-relative-martyred-in` captain-st-kornelius-shmavon-christs-relative-martyred-in: `armenian`
 - `comm:children-of-bethlehem-acacius-the-witness-movkima-the` children-of-bethlehem-acacius-the-witness-movkima-the: `armenian`
-- `comm:christs-seventy-two-disciples--repose` christs-seventy-two-disciples--repose: `armenian`
-- `comm:christs-twelve-apostles-and-thirteenth-apostle-paul--repose` christs-twelve-apostles-and-thirteenth-apostle-paul--repose: `armenian`
+- `comm:christs-seventy-two-disciples` christs-seventy-two-disciples: `armenian`
+- `comm:christs-twelve-apostles-and-thirteenth-apostle-paul` christs-twelve-apostles-and-thirteenth-apostle-paul: `armenian`
 - `comm:commemoration-of-the-tabernacle-of-old-testament-or` Commemoration of the Tabernacle of Old Testament (or the Old Ark) and the Feast of the New Holy Church: `armenian`
 - `comm:constantine-the-emperor-and-companions` constantine-the-emperor-and-companions: `armenian`
 - `comm:cyprian-bishop-of-carthage-and-the-45-martyrs` cyprian-bishop-of-carthage-and-the-45-martyrs: `armenian`
@@ -98,52 +98,52 @@ None.
 
 | Record | ro | en |
 | --- | --- | --- |
-| `persons/aaron` | — | ✓ |
-| `persons/aba-hour` | — | ✓ |
-| `persons/abahor-bisoura` | — | ✓ |
-| `persons/abakragoun` | — | ✓ |
-| `persons/abaskhiroun-the-soldier` | — | ✓ |
-| `persons/abdias-of-persia` | — | ✓ |
-| `persons/abdicius-of-persia` | — | ✓ |
-| `persons/abe-fam` | — | ✓ |
-| `persons/abgar` | — | ✓ |
-| `persons/abibas` | — | ✓ |
-| `persons/aboudimos-of-the-isle-of-tenedos` | — | ✓ |
-| `persons/abraam-coptic` | — | ✓ |
-| `persons/abraam-of-el-fayyoum` | — | ✓ |
-| `persons/abraam` | — | ✓ |
-| `persons/abracius` | — | ✓ |
 | `persons/abraham-2` | — | ✓ |
-| `persons/abraham-coptic` | — | ✓ |
-| `persons/abraham-of-bulgaria` | — | ✓ |
-| `persons/abramius-of-galich-or-chukhloma-lake` | — | ✓ |
-| `persons/abramius-of-mirozh` | — | ✓ |
-| `persons/abramius-of-rostov` | — | ✓ |
-| `persons/abramius-the-lover-of-labor-of-the` | — | ✓ |
-| `persons/abramius-the-wonderworker-of-smolensk` | — | ✓ |
-| `persons/abriamus` | — | ✓ |
-| `persons/acacius-of-apamea` | — | ✓ |
-| `persons/acacius-of-constantinople` | — | ✓ |
-| `persons/acacius-of-jerusalem` | — | ✓ |
-| `persons/acacius-the-younger-of-mount-athos` | — | ✓ |
-| `persons/achaz` | — | ✓ |
-| `persons/achilles-of-larissa` | — | ✓ |
-| `persons/achilles` | — | ✓ |
-| `persons/achindin` | ✓ | — |
-| `persons/acvila-the-apostle` | ✓ | — |
-| `persons/admiral-theodore-ushakov-of-the-russian-naval` | — | ✓ |
-| `persons/adrian-2` | — | ✓ |
-| `persons/adrian-at-caesarea` | — | ✓ |
-| `persons/adrian-of-ondrusov` | — | ✓ |
-| `persons/adrian-of-poshekhonye` | — | ✓ |
-| `persons/afraat-persanul` | ✓ | — |
-| `persons/african` | ✓ | — |
+| `persons/ahijah-the-prophet` | — | ✓ |
+| `persons/aithalas-of-egypt` | — | ✓ |
+| `persons/akepsimas-2` | — | ✓ |
+| `persons/akepsimas-the-hermit-of-cyrrhus-in-syria` | — | ✓ |
+| `persons/alexander-of-adrianopolis` | — | ✓ |
+| `persons/alphaeus-of-caesarea` | — | ✓ |
+| `persons/ananias-of-persia` | — | ✓ |
+| `persons/anastasius-the-fuller-at-salona-in-dalmatia` | — | ✓ |
+| `persons/andrew-3` | — | ✓ |
+| `persons/andrew-the-fool-for-christ-at-constantinople` | — | ✓ |
+| `persons/angelos-of-chios` | — | ✓ |
+| `persons/anna-4` | — | ✓ |
+| `persons/anna-coptic` | — | ✓ |
+| `persons/antoninus-and-forty-children-converted-by-their` | — | ✓ |
+| `persons/ares-in-cilicia` | — | ✓ |
+| `persons/arsenius-of-latros` | — | ✓ |
+| `persons/athanasius-the-younger-of-constantinople` | — | ✓ |
+| `persons/athenodorus-of-mesopotamia` | — | ✓ |
+| `persons/auctus` | — | ✓ |
+| `persons/benjamin-the-deacon-of-persia` | — | ✓ |
+| `persons/c-sarius` | — | ✓ |
+| `persons/capitolina` | — | ✓ |
+| `persons/cyriacus-of-jerusalem` | — | ✓ |
+| `persons/daniel-the-confessor-of-spain-and-egypt` | — | ✓ |
+| `persons/dasius` | — | ✓ |
+| `persons/dionysios-the-monk` | — | ✓ |
+| `persons/domnina-of-anazarbus` | — | ✓ |
+| `persons/domninus-of-thessalonica` | — | ✓ |
+| `persons/eleutherius-the-deacon` | — | ✓ |
+| `persons/eroteis-of-cappadocia` | — | ✓ |
+| `persons/euphrasia-coptic` | — | ✓ |
+| `persons/eusebius-3` | — | ✓ |
+| `persons/euthymius-of-dochiariou-monastery` | — | ✓ |
+| `persons/faustus` | — | ✓ |
+| `persons/gabriel-i-of-serbia` | — | ✓ |
+| `persons/gaius-2` | — | ✓ |
+| `persons/gaius-3` | — | ✓ |
+| `persons/gaius-the-apostle` | — | ✓ |
+| `persons/gemellus-of-paphlagonia` | — | ✓ |
 
-… and 4018 more.
+… and 66 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3765 · `en`: 0 of 3765.
+Lives written so far: `ro`: 1 of 3755 · `en`: 1 of 3755.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3765 · `en`: 0 of 3765.
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 | Righteous Achaz (Ahaz) | — | — |
 
-… and 3725 more.
+… and 3714 more.

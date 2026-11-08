@@ -104,7 +104,7 @@ O linie din calendar are una sau mai multe pomeniri tipărite împreună, plus s
 - Fiecare limbă are fișierele ei: `i18n/ro/...`, `i18n/en/...`, `i18n/sr-Cyrl/...`, `i18n/grc/...`. Codurile urmează BCP 47.
 - O persoană, un grup, un loc, o icoană și o tradiție au nevoie de nume în cel puțin o limbă. Pentru română și engleză (limbile primei versiuni), lipsa e semnalată ca avertisment.
 - Zilele de sfinți (`kind: repose`) își iau titlul din persoană, deci nu au nevoie de fișier de limbă propriu; îl adaugi doar pentru nume populare (`names.folk`, ex. *Sângeorz*, *Никољдан*).
-- `translation.method` spune de unde vine textul: `original` (scris direct în limba respectivă), `human` (tradus de un om) sau `machine` (traducere automată). Textele traduse automat nu se publică până nu ajung la statutul `reviewed`.
+- `translation.method` spune de unde vine textul: `original` (scris direct în limba respectivă), `human` (tradus de un om) sau `machine` (traducere automată), iar `translation.from` din ce limbă s-a tradus. Site-ul arată traducerea automată în limba cititorului, cu nota „Traducere automată din …, încă nerevizuită”; nota dispare când cineva o verifică și trece `translation.status` la `reviewed`.
 - Formele gramaticale (`names.forms.genitive`, `names.forms.vocative`) servesc la titluri și rugăciuni: *Acatistul Sfântului Ierarh Nicolae*, *Sfinte Ierarhe Nicolae, roagă-te pentru noi*.
 
 ## Cum adaugi un sfânt
@@ -158,8 +158,8 @@ Cum lucrează:
 - **O nouă rulare** recunoaște ce a importat deja (după ID-ul OCA, pagina doxologia, titlul oficial al rândului sau linkul sursei) și adaugă doar ce lipsește.
 - **Aceeași pomenire din surse diferite** devine o singură înregistrare: în aceeași zi, numele se compară după o cheie de transliterare (*Pigasie* / *Pegasius*, *Hristofor* / *Christopher*), după un tabel de echivalențe (*Ioan* / *John*, *Vasile* / *Basil*) și după epitete, locuri și numere (*din Veria* nu e *of Dymsk*, *Eustatie I* nu e *Eustatie al II-lea*). Același sfânt în altă zi (aceeași pagină doxologia, același nume complet) rămâne aceeași persoană, cu încă o pomenire.
 - **Listele rusă și sârbă din orthodox-calendar** dau ziua civilă în care aceste Biserici, pe stil vechi, țin pomenirea: Sf. Serafim de Sarov apare pe 15 ianuarie, iar ziua lui din Minei e 2 ianuarie. Importul caută sfântul la data din Minei (cu 13 zile mai devreme, socotit ca într-un an bisect: 1 martie e 17 februarie); dacă nu-l găsește acolo, îl caută la data civilă, unde OCA ține câțiva sfinți din secolul XX (Sf. Tihon, Sfinții Mucenici Împărătești). Numele fără titlu din liste (*Basil of Ostrog*) iau chipul sfințeniei din listă și se potrivesc cu un alt sfânt doar dacă se potrivesc și chipul sfințeniei, și locul.
-- **Numele unei persoane** e numele sfântului, nu titlul pomenirii: din *Repose of Venerable Seraphim, Wonderworker of Sarov* sau *Adormirea Sfântului Apostol Ioan* rămâne numele sfântului, iar *Glorification of Saint John of Kronstadt* devine o pomenire `glorification` a Sf. Ioan de Kronstadt. Aducerile de moaște (*Relocation of the relics of …*, *First Translation of the relics of …*) devin pomeniri `relics_translation` ale sfântului, întâmplările din viața lui (*Nativity of Saint Nicholas*, *Entrance of the Apostle Andrew into Georgia*, *The Coming of Saint Severus … to Egypt*) pomeniri `event` ale lui, iar evenimentele fără sfânt (*Commemoration of the Great Earthquake …*) pomeniri `event` fără subiect. Niciuna nu devine persoană.
-- **Locurile și epitetele de după nume** rămân în nume: *Mitropolitul Moscovei și Kolomnei*, *Iustin Martirul și Filosoful*, *of Prague, Bohemia and Moravo-Cilezsk*, *King and Hymnographer*. *Equals of the Apostles and Teachers of the Slavs, Cyril and Methodius* și *Constantine with his Mother Helen* numesc câte doi sfinți. Un rând copt care numește un sfânt și o aducere de moaște (*The Martyrdom of St. Timothy and the Relocation of the Body of St. Theodore*) dă două pomeniri pe același rând de calendar.
+- **Numele unei persoane** e numele sfântului, nu titlul pomenirii: din *Repose of Venerable Seraphim, Wonderworker of Sarov*, *Beheading of Venerable Cornelius* sau *Adormirea Sfântului Apostol Ioan* rămâne numele sfântului, iar *Glorification of Saint John of Kronstadt* devine o pomenire `glorification` a Sf. Ioan de Kronstadt. Aducerile de moaște (*Relocation of the relics of …*, *First Translation of the relics of …*) devin pomeniri `relics_translation` ale sfântului, întâmplările din viața lui sau din istoria moaștelor lui (*Nativity of Saint Nicholas*, *Entrance of the Apostle Andrew into Georgia*, *The Coming of Saint Severus … to Egypt*, *The Burning of Saint Sava's relics*) pomeniri `event` ale lui, evenimentele fără sfânt (*Commemoration of the Great Earthquake …*) pomeniri `event` fără subiect, iar *The Holy Transfiguration of our Lord …* și *the Life giving Annunciation* sunt praznicele Schimbării la Față și Bunei Vestiri. Niciuna nu devine persoană.
+- **Locurile și epitetele de după nume** rămân în nume (*Mitropolitul Moscovei și Kolomnei*, *Iustin Martirul și Filosoful*, *of Prague, Bohemia and Moravo-Cilezsk*, *King and Hymnographer*), iar titlurile dinaintea lor nu devin nume (*Holy and Righteous Ancestors of God, Joachim and Anna*, *Unmercenary Physicians Cosmas and Damian*). *Equals of the Apostles and Teachers of the Slavs, Cyril and Methodius*, *Constantine with his Mother Helen* și *Cleopatra with her son John* numesc câte doi sfinți; un rând cu însoțitori numărați (*Empress Augusta, Porphyrius the General, the 50 philosophers and the 200 Soldiers …*, *Christ’s seventy-two Disciples*) e un grup. Un rând copt care numește un sfânt și o aducere de moaște (*The Martyrdom of St. Timothy and the Relocation of the Body of St. Theodore*) sau două grupuri (*Holy Martyrs Alphaeus, Zacchaeus, Romanus and John, and the Commemoration of the Saints Thomas, Victor, and Isaac*) dă două pomeniri pe același rând de calendar.
 - **Dublurile unite** păstrează ID-ul publicat, iar celălalt trece în `aliases`; importul nu dă unei înregistrări noi un ID aflat în `aliases`.
 - **Pomenirile fixe ale OCA** sunt cele care cad în aceeași zi în 2026 și în 2028; celelalte țin de ciclul mobil și se lasă deoparte. La fel, duminicile, Săptămâna Mare și celelalte zile mobile din calendarul românesc.
 - **Patriarhia Ecumenică și Biserica Sârbă** primesc pomenirile pe care le au și calendarul BOR, și cel al OCA (Mineiul bizantin comun), cu `confidence: low`, plus sfinții locali sârbi. Biserica Greciei rămâne de completat.
@@ -167,7 +167,25 @@ Cum lucrează:
 - **Postul din calendarul oficial** (notele „Dezlegare la pește”, „Harți”, „Post” și „Dezlegare la brânză, lapte, ouă și pește” din titlul zilei) ajunge în `data/traditions/romanian/overrides/<an>.json`. Calendarul oficial tipărește toate dezlegările la pește, deci o zi în care [modelul de post](#calendarul-calculat) ar da pește, iar calendarul nu, primește postul modelului fără dezlegare. Postul deja scris pentru o zi nu se rescrie; valorile care diferă de calendarul oficial se numără în raport la `patriarhia.fasting-kept`.
 - **Înregistrările existente nu se rescriu**: importul le recunoaște și le pune doar în calendarele în care lipseau; rândurile noi se adaugă după cele existente ale zilei. Toate înregistrările noi sunt ciorne, cu sursele lor și cu nota „Importat automat … de verificat” în `editorial.notes`.
 
-Ce rămâne de lucru după import: numele în limba care lipsește (sfinții găsiți doar în română sau doar în engleză apar ca avertismente `i18n.missing-locale`), zilele armene, chipul sfințeniei acolo unde titlul nu-l spune (notat în `editorial.notes`), și revizuirea potrivirilor făcute automat.
+- **Traducerile automate** nu contează la potrivire: numele se compară doar cu ce au scris sursele și redactorii.
+
+Ce rămâne de lucru după import: numele în limba care lipsește (sfinții găsiți doar în română sau doar în engleză apar ca avertismente `i18n.missing-locale`, până îi traduce `npm run translate`), zilele armene, chipul sfințeniei acolo unde titlul nu-l spune (notat în `editorial.notes`), și revizuirea potrivirilor făcute automat.
+
+## Traducerea numelor
+
+```bash
+npm run translate -- --export
+```
+
+Multe înregistrări au nume doar într-una din limbile site-ului: sfinții din calendarul OCA, din sinaxarul copt și din calendarul armean doar în engleză, cei din calendarul BOR doar în română. `npm run translate -- --export` (`tools/translate.ts`) scrie, pentru fiecare limbă, ce îi lipsește în `build/translate/<limbă>.json` (necomis): numele și textele scurte (`summary`, `synaxarion`) din fișierele de limbă, plus viețile lungi (`.md`). Fiecare intrare are textul de tradus (`source`), limba lui (`from`) și context: felul înregistrării, genul, chipul sfințeniei, tradițiile care o pomenesc și numele pe care înregistrările legate de ea le au deja în limba țintă.
+
+Completezi `target` cu traducerea, în aceeași formă ca `source` (pentru persoane și `names.full`, `names.short`, `names.given`, în stilul limbii țintă: *Sf. Cuv. Anatolie I de la Optina* / *Venerable Anatole I of Optina*), apoi:
+
+```bash
+npm run translate -- --apply
+```
+
+`--apply` scrie fișierele în `data/i18n/<limbă>/`, cu `translation` `{ "status": "machine", "method": "machine", "from": "en", "date": … }`; `--method human` le marchează ca traduse de un om. Intrările necompletate se sar. Textul pe care o înregistrare îl are deja într-o limbă nu se înlocuiește niciodată; o traducere automată mai veche, da. Variantele de nume, numele populare și onomasticile nu se traduc: țin de fiecare limbă. Rulează apoi `npm run check`.
 
 ## Ce verifică validatorul
 
@@ -198,8 +216,8 @@ Datele din `data/` au pornit de la 17 cazuri-limită alese ca să pună schema l
 
 Restul vine din [importul din surse](#importul-din-surse). Pe scurt, acum:
 
-- 3.765 persoane (1.554 cu nume în română, 3.109 în engleză, 898 în ambele), 353 de grupuri, 4.653 de pomeniri, 306 icoane;
-- calendarul BOR are toate cele 366 de zile (1.625 de rânduri, 765 cu titlul oficial), cel rusesc 366 de zile (2.798 de rânduri), cele ale Patriarhiei Ecumenice și Serbiei câte 354 de zile (898 și 972 de rânduri, cu încredere scăzută), cel copt 365 de zile (696 de rânduri); cele 146 de pomeniri armene așteaptă regula zilei;
+- 3.755 de persoane (cu nume din surse: 1.554 în română, 3.101 în engleză, 900 în ambele), 356 de grupuri, 4.652 de pomeniri, 306 icoane;
+- calendarul BOR are toate cele 366 de zile (1.625 de rânduri, 765 cu titlul oficial), cel rusesc 366 de zile (2.798 de rânduri), cele ale Patriarhiei Ecumenice și Serbiei câte 355 de zile (899 și 973 de rânduri, cu încredere scăzută), cel copt 365 de zile (696 de rânduri); cele 146 de pomeniri armene așteaptă regula zilei;
 - 8 tradiții: BOR, Patriarhia Ecumenică, Biserica Greciei, Rusia, Serbia (Biserici răsăritene), copți și armeni (Biserici orientale), Biserica Asiriană a Răsăritului;
 - texte în 8 limbi: română, engleză, greacă (modernă și bizantină), rusă, sârbă (chirilică), armeană, arabă.
 

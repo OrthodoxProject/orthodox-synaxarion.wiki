@@ -508,7 +508,7 @@ Type: string
 
 ### translation
 
-Where the text comes from: 'original' (written in this language), 'human' (human translation) or 'machine' (machine translation). Machine-translated texts are not published until their status is 'reviewed' or 'approved'.
+Where the text comes from: 'original' (written in this language), 'human' (human translation) or 'machine' (machine translation). Machine-translated texts are published with a notice that no one has reviewed them, until their status is 'reviewed' or 'approved'.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
