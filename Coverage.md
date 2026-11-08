@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3804 | 3804 | 0 | 0 |
+| persons | 3758 | 3758 | 0 | 0 |
 | groups | 355 | 355 | 0 | 0 |
-| commemorations | 4658 | 4658 | 0 | 0 |
+| commemorations | 4653 | 4653 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3804 | 1558 | 3143 | 0 | 2 | 0 | 1 | 1 | 3 |
+| persons | 3758 | 1554 | 3102 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 355 | 53 | 334 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4658 | 345 | 740 | 0 | 3 | 0 | 0 | 5 | 8 |
+| commemorations | 4653 | 341 | 770 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 149 | 216 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -139,11 +139,11 @@ None.
 | `persons/afraat-persanul` | ✓ | — |
 | `persons/african` | ✓ | — |
 
-… and 4037 more.
+… and 4024 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3804 · `en`: 0 of 3804.
+Lives written so far: `ro`: 1 of 3758 · `en`: 0 of 3758.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3804 · `en`: 0 of 3804.
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 | Righteous Achaz (Ahaz) | — | — |
 
-… and 3764 more.
+… and 3718 more.
