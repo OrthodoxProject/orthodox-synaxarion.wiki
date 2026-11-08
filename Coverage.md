@@ -4,8 +4,8 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3758 | 3758 | 0 | 0 |
-| groups | 355 | 355 | 0 | 0 |
+| persons | 3765 | 3765 | 0 | 0 |
+| groups | 353 | 353 | 0 | 0 |
 | commemorations | 4653 | 4653 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3758 | 1554 | 3102 | 0 | 2 | 0 | 1 | 1 | 3 |
-| groups | 355 | 53 | 334 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4653 | 341 | 770 | 0 | 3 | 0 | 0 | 5 | 8 |
+| persons | 3765 | 1554 | 3109 | 0 | 2 | 0 | 1 | 1 | 3 |
+| groups | 353 | 53 | 332 | 0 | 0 | 0 | 0 | 0 | 0 |
+| commemorations | 4653 | 341 | 759 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 149 | 216 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -64,6 +64,7 @@ None.
 - `comm:anton-the-hermit--repose` anton-the-hermit--repose: `armenian`
 - `comm:antoninus-theophilus-anicetus-and-potinus` antoninus-theophilus-anicetus-and-potinus: `armenian`
 - `comm:apostle-st-james-and-evangelist-st-john` apostle-st-james-and-evangelist-st-john: `armenian`
+- `comm:apostle-thaddeus-and-the-virgin-sandoukht` apostle-thaddeus-and-the-virgin-sandoukht: `armenian`
 - `comm:apostles-anania-matthias-barnabas-philip-john-and-silas` apostles-anania-matthias-barnabas-philip-john-and-silas: `armenian`
 - `comm:apostles-andrew-and-phillip` apostles-andrew-and-phillip: `armenian`
 - `comm:apostles-st-peter-and-paul` apostles-st-peter-and-paul: `armenian`
@@ -72,6 +73,7 @@ None.
 - `comm:aret-and-companions` aret-and-companions: `armenian`
 - `comm:astvatsatoor--repose` astvatsatoor--repose: `armenian`
 - `comm:atomians` atomians: `armenian`
+- `comm:beheading-of-john-the-baptist-armenian` Commemoration of Beheading of St. John the Baptist: `armenian`
 - `comm:bishop-akipsimos-priest-hovsep-deacon-ayitala-and-martyr` bishop-akipsimos-priest-hovsep-deacon-ayitala-and-martyr: `armenian`
 - `comm:bishop-st-mark-priest-st-pion-deacons-st` bishop-st-mark-priest-st-pion-deacons-st: `armenian`
 - `comm:bishop-st-theopompus-martyr-st-theovna-and-soldiers` bishop-st-theopompus-martyr-st-theovna-and-soldiers: `armenian`
@@ -90,8 +92,6 @@ None.
 - `comm:elijah-the-prophet--armenian` elijah-the-prophet--armenian: `armenian`
 - `comm:elisha-the-prophet--armenian` elisha-the-prophet--armenian: `armenian`
 - `comm:epiphanius-the-cypriot-babylas-the-patriarch-and-companions` epiphanius-the-cypriot-babylas-the-patriarch-and-companions: `armenian`
-- `comm:eustatheos-his-wife-theophista-and-companions` eustatheos-his-wife-theophista-and-companions: `armenian`
-- `comm:eustratius-ogsentius-eugenius-ovrestes-and-mardarius` eustratius-ogsentius-eugenius-ovrestes-and-mardarius: `armenian`
 - … and 106 more
 
 ### Records without a name in `ro` or `en`
@@ -139,11 +139,11 @@ None.
 | `persons/afraat-persanul` | ✓ | — |
 | `persons/african` | ✓ | — |
 
-… and 4024 more.
+… and 4018 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3758 · `en`: 0 of 3758.
+Lives written so far: `ro`: 1 of 3765 · `en`: 0 of 3765.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3758 · `en`: 0 of 3758.
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 | Righteous Achaz (Ahaz) | — | — |
 
-… and 3718 more.
+… and 3725 more.
