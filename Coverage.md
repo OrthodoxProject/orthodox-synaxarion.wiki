@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3923 | 3923 | 0 | 0 |
+| persons | 3804 | 3804 | 0 | 0 |
 | groups | 355 | 355 | 0 | 0 |
-| commemorations | 4769 | 4769 | 0 | 0 |
+| commemorations | 4658 | 4658 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3923 | 1561 | 3252 | 0 | 2 | 0 | 1 | 1 | 3 |
+| persons | 3804 | 1558 | 3143 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 355 | 53 | 334 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4769 | 345 | 741 | 0 | 3 | 0 | 0 | 5 | 8 |
+| commemorations | 4658 | 345 | 740 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 149 | 216 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -139,11 +139,11 @@ None.
 | `persons/afraat-persanul` | ✓ | — |
 | `persons/african` | ✓ | — |
 
-… and 4159 more.
+… and 4037 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3923 · `en`: 0 of 3923.
+Lives written so far: `ro`: 1 of 3804 · `en`: 0 of 3804.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ Lives written so far: `ro`: 1 of 3923 · `en`: 0 of 3923.
 | Martyr Abraham of Bulgaria | — | — |
 | Saint Abraham, Bishop of Charres, Mesopotamia | — | — |
 | Venerable Abraham | — | — |
-| Repose of Venerable Abramius of Galich or Chukhloma Lake, disciple of Venerable Sergius of Radonezh | — | — |
+| Venerable Abramius of Galich or Chukhloma Lake, disciple of Venerable Sergius of Radonezh | — | — |
 | Venerable Abramius, Abbot of Mirozh, Pskov | — | — |
 | Venerable Abramius, Archimandrite of Rostov | — | — |
 | Venerable Abramius the lover-of-labor of the Kiev Near Caves | — | — |
@@ -182,10 +182,10 @@ Lives written so far: `ro`: 1 of 3923 · `en`: 0 of 3923.
 | Saint Acacius, Patriarch of Constantinople | — | — |
 | Saint Acacius, Bishop of Jerusalem | — | — |
 | Venerable Acacius of Sinai, who is mentioned in the Ladder | — | — |
-| Venerable Acacius of Sinai, who is mentioned in the Ladder | — | — |
 | Martyr Acacius the Centurion at Byzantium | — | — |
 | Saint Acacius the Confessor | — | — |
 | Venerable Acacius the Younger of Mount Athos | — | — |
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
+| Righteous Achaz (Ahaz) | — | — |
 
-… and 3883 more.
+… and 3764 more.
