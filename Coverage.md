@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 4130 (`ro`: 3168 · `en`: 962).
+Machine translations waiting for review, shown on the website with a notice: 4129 (`ro`: 3168 · `en`: 961).
 
 ## Calendars in 2026
 
