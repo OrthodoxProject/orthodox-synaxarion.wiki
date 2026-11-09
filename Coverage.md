@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3752 | 3752 | 0 | 0 |
-| groups | 356 | 356 | 0 | 0 |
-| commemorations | 4651 | 4651 | 0 | 0 |
+| persons | 3750 | 3750 | 0 | 0 |
+| groups | 357 | 357 | 0 | 0 |
+| commemorations | 4652 | 4652 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3752 | 3656 | 3752 | 0 | 2 | 0 | 1 | 1 | 3 |
-| groups | 356 | 350 | 356 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4651 | 952 | 955 | 0 | 3 | 0 | 0 | 5 | 8 |
+| persons | 3750 | 3654 | 3750 | 0 | 2 | 0 | 1 | 1 | 3 |
+| groups | 357 | 351 | 357 | 0 | 0 | 0 | 0 | 0 | 0 |
+| commemorations | 4652 | 951 | 954 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 4128 (`ro`: 3168 · `en`: 960).
+Machine translations waiting for review, shown on the website with a notice: 4126 (`ro`: 3169 · `en`: 957).
 
 ## Calendars in 2026
 
@@ -143,7 +143,7 @@ None.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3752 · `en`: 1 of 3752.
+Lives written so far: `ro`: 1 of 3750 · `en`: 1 of 3750.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3752 · `en`: 1 of 3752.
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 | Righteous Achaz (Ahaz) | — | — |
 
-… and 3711 more.
+… and 3709 more.
