@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3739 | 3739 | 0 | 0 |
+| persons | 3752 | 3752 | 0 | 0 |
 | groups | 355 | 355 | 0 | 0 |
-| commemorations | 4639 | 4639 | 0 | 0 |
+| commemorations | 4647 | 4647 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3739 | 3643 | 3739 | 0 | 2 | 0 | 1 | 1 | 3 |
+| persons | 3752 | 3656 | 3752 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 355 | 349 | 355 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4639 | 951 | 954 | 0 | 3 | 0 | 0 | 5 | 8 |
+| commemorations | 4647 | 955 | 958 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 4099 (`ro`: 3157 · `en`: 942).
+Machine translations waiting for review, shown on the website with a notice: 4115 (`ro`: 3174 · `en`: 941).
 
 ## Calendars in 2026
 
@@ -143,7 +143,7 @@ None.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3739 · `en`: 1 of 3739.
+Lives written so far: `ro`: 1 of 3752 · `en`: 1 of 3752.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -171,6 +171,7 @@ Lives written so far: `ro`: 1 of 3739 · `en`: 1 of 3739.
 | Martyr Abraham of Bulgaria | — | — |
 | Saint Abraham, Bishop of Charres, Mesopotamia | — | — |
 | Venerable Abraham | — | — |
+| Hieromartyr Abramius, Bishop of Arbela in Assyria | — | — |
 | Venerable Abramius of Galich or Chukhloma Lake, disciple of Venerable Sergius of Radonezh | — | — |
 | Venerable Abramius, Abbot of Mirozh, Pskov | — | — |
 | Venerable Abramius, Archimandrite of Rostov | — | — |
@@ -186,6 +187,5 @@ Lives written so far: `ro`: 1 of 3739 · `en`: 1 of 3739.
 | Saint Acacius the Confessor | — | — |
 | Venerable Acacius the Younger of Mount Athos | — | — |
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
-| Righteous Achaz (Ahaz) | — | — |
 
-… and 3698 more.
+… and 3711 more.
