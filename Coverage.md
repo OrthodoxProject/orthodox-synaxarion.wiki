@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3758 | 3758 | 0 | 0 |
-| groups | 356 | 356 | 0 | 0 |
-| commemorations | 4667 | 4667 | 0 | 0 |
+| persons | 3679 | 3679 | 0 | 0 |
+| groups | 354 | 354 | 0 | 0 |
+| commemorations | 4585 | 4585 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3758 | 3662 | 3758 | 0 | 2 | 0 | 1 | 1 | 3 |
-| groups | 356 | 350 | 356 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4667 | 957 | 960 | 0 | 3 | 0 | 0 | 5 | 8 |
+| persons | 3679 | 3584 | 3679 | 0 | 2 | 0 | 1 | 1 | 3 |
+| groups | 354 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 0 |
+| commemorations | 4585 | 955 | 958 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 4116 (`ro`: 3179 · `en`: 937).
+Machine translations waiting for review, shown on the website with a notice: 3949 (`ro`: 3097 · `en`: 852).
 
 ## Calendars in 2026
 
@@ -38,11 +38,11 @@ Machine translations waiting for review, shown on the website with a notice: 411
 | Armenian Apostolic Church (`armenian`) | `gregorian` | 0 | 146 | 0 | — | 0 of 365 |
 | Assyrian Church of the East (`assyrian`) | `gregorian` | 0 | 0 | 0 | — | 0 of 365 |
 | Coptic Orthodox Church (`coptic`) | `coptic` | 365 | 1 | 0 | — | 365 of 365 |
-| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 355 | 2 | 0 | — | 354 of 365 |
+| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 359 | 2 | 0 | — | 358 of 365 |
 | Church of Greece (`greece`) | `revised_julian` | 0 | 0 | 0 | — | 0 of 365 |
 | Romanian Orthodox Church (`romanian`) | `revised_julian` | 366 | 3 | 6 | 2026 | 365 of 365 |
 | Russian Orthodox Church (`russian`) | `julian` | 366 | 2 | 0 | — | 365 of 365 |
-| Serbian Orthodox Church (`serbian`) | `julian` | 355 | 2 | 0 | — | 354 of 365 |
+| Serbian Orthodox Church (`serbian`) | `julian` | 358 | 2 | 0 | — | 357 of 365 |
 
 ## What is missing
 
@@ -139,11 +139,11 @@ None.
 | `persons/gaius-the-apostle` | — | ✓ |
 | `persons/gemellus-of-paphlagonia` | — | ✓ |
 
-… and 66 more.
+… and 65 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3758 · `en`: 1 of 3758.
+Lives written so far: `ro`: 1 of 3679 · `en`: 1 of 3679.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3758 · `en`: 1 of 3758.
 | Venerable Acacius the Younger of Mount Athos | — | — |
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 
-… and 3717 more.
+… and 3638 more.
