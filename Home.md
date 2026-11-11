@@ -9,9 +9,9 @@
 
 |  | Count |
 | --- | --- |
-| Saints, the Theotokos and angels | 3761 |
+| Saints, the Theotokos and angels | 3758 |
 | Groups of saints | 356 |
-| Commemorations | 4669 |
+| Commemorations | 4667 |
 | Places | 27 |
 | Hymns | 2 |
 | Sources | 9 |
