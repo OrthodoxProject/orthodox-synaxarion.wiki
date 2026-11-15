@@ -10,8 +10,9 @@ A local Church or calendar tradition (data/traditions/<id>/tradition.json): its 
 | --- | --- | --- | --- |
 | `id` | [traditionId](Schema-definitions#traditionid) | yes |  |
 | `family` | `eastern_orthodox`, `oriental_orthodox`, `church_of_the_east` | yes |  |
-| `parent` | [traditionId](Schema-definitions#traditionid) |  | Mother Church, for metropolises or autonomous Churches that follow it (e.g. moldova-bessarabia → romanian). |
+| `parent` | [traditionId](Schema-definitions#traditionid) |  | Mother Church of a metropolis or of an autonomous Church (e.g. moldova-bessarabia → romanian). It says to which Church the tradition belongs, not which calendar it keeps (see calendar_from). |
 | `status` | `autocephalous`, `autonomous`, `self_governing`, `other` |  |  |
+| `calendar_from` | [traditionId](Schema-definitions#traditionid) |  | Tradition whose calendar this one keeps (e.g. moldova-bessarabia → romanian): its fixed and movable lines, transfers and yearly overrides, followed by this tradition's own lines. An own line replaces the inherited lines of the same commemorations; symbols and official titles that this tradition does not define are the other one's. Observances are not inherited. |
 | `calendar_style` | [calendarStyle](Schema-definitions#calendarstyle) | yes |  |
 | `calendar_history` | array of object |  | Calendar styles used before the current one. |
 | `calendar_history[].style` | [calendarStyle](Schema-definitions#calendarstyle) | yes |  |
