@@ -4,13 +4,13 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3679 | 3679 | 0 | 0 |
+| persons | 3680 | 3680 | 0 | 0 |
 | groups | 354 | 354 | 0 | 0 |
-| commemorations | 4585 | 4585 | 0 | 0 |
+| commemorations | 4586 | 4586 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 306 | 306 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
-| sources | 9 | 9 | 0 | 0 |
+| sources | 11 | 11 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 |
 
 ## Languages
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3679 | 3584 | 3679 | 0 | 2 | 0 | 1 | 1 | 3 |
+| persons | 3680 | 3585 | 3680 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 354 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4585 | 955 | 958 | 0 | 3 | 0 | 0 | 5 | 8 |
+| commemorations | 4586 | 955 | 958 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 3949 (`ro`: 3097 · `en`: 852).
+Machine translations waiting for review, shown on the website with a notice: 3944 (`ro`: 3092 · `en`: 852).
 
 ## Calendars in 2026
 
@@ -143,7 +143,7 @@ None.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3679 · `en`: 1 of 3679.
+Lives written so far: `ro`: 1 of 3680 · `en`: 1 of 3680.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3679 · `en`: 1 of 3679.
 | Venerable Acacius the Younger of Mount Athos | — | — |
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 
-… and 3638 more.
+… and 3639 more.
