@@ -4,9 +4,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3851 | 3851 | 0 | 0 |
+| persons | 3840 | 3840 | 0 | 0 |
 | groups | 385 | 385 | 0 | 0 |
-| commemorations | 4646 | 4646 | 0 | 0 |
+| commemorations | 4637 | 4637 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 237 | 237 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | bg | el | grc | hy | ka | ru | sr-Cyrl | uk |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3851 | 3549 | 3635 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
+| persons | 3840 | 3538 | 3624 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
 | groups | 385 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 31 | 0 | 0 | 0 |
-| commemorations | 4646 | 880 | 883 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
+| commemorations | 4637 | 882 | 885 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 237 | 237 | 237 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 15 | 15 | 15 | 1 | 1 | 3 | 0 | 1 | 1 | 1 | 2 | 2 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 3624 (`ro`: 2914 · `en`: 710).
+Machine translations waiting for review, shown on the website with a notice: 3597 (`ro`: 2904 · `en`: 693).
 
 ## Calendars in 2026
 
@@ -150,7 +150,7 @@ None.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3851 · `en`: 1 of 3851.
+Lives written so far: `ro`: 1 of 3840 · `en`: 1 of 3840.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -195,4 +195,4 @@ Lives written so far: `ro`: 1 of 3851 · `en`: 1 of 3851.
 | Saint Acacius the Confessor | — | — |
 | Venerable Acacius the Younger of Mount Athos | — | — |
 
-… and 3810 more.
+… and 3799 more.
