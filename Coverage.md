@@ -4,13 +4,13 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3840 | 3840 | 0 | 0 |
-| groups | 385 | 385 | 0 | 0 |
-| commemorations | 4637 | 4637 | 0 | 0 |
+| persons | 10520 | 10520 | 0 | 0 |
+| groups | 866 | 866 | 0 | 0 |
+| commemorations | 9557 | 9557 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
-| icons | 237 | 237 | 0 | 0 |
+| icons | 274 | 274 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
-| sources | 12 | 12 | 0 | 0 |
+| sources | 13 | 13 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 |
 
 ## Languages
@@ -19,14 +19,14 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | bg | el | grc | hy | ka | ru | sr-Cyrl | uk |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3840 | 3538 | 3624 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
-| groups | 385 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 31 | 0 | 0 | 0 |
-| commemorations | 4637 | 882 | 885 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
+| persons | 10520 | 10218 | 3624 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
+| groups | 866 | 829 | 354 | 0 | 0 | 0 | 0 | 0 | 31 | 0 | 0 | 0 |
+| commemorations | 9557 | 2000 | 885 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| icons | 237 | 237 | 237 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| icons | 274 | 274 | 237 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| traditions | 15 | 15 | 15 | 1 | 1 | 3 | 0 | 1 | 1 | 1 | 2 | 2 |
+| traditions | 16 | 16 | 16 | 1 | 1 | 3 | 0 | 1 | 1 | 1 | 2 | 2 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Machine translations waiting for review, shown on the website with a notice: 3597 (`ro`: 2904 · `en`: 693).
@@ -43,6 +43,7 @@ Machine translations waiting for review, shown on the website with a notice: 359
 | Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 360 | 2 | 0 | — | 359 of 365 |
 | Georgian Orthodox Church (`georgian`) | `julian` | 362 | 0 | 0 | — | 361 of 365 |
 | Church of Greece (`greece`) | `revised_julian` | 0 | 0 | 0 | — | 0 of 365 |
+| Orthodox Church of Moldova (`moldova`) | `julian` | 366 | 2 | 0 | — | 365 of 365 |
 | Metropolis of Bessarabia (`moldova-bessarabia`) | `revised_julian`, keeps `romanian` | 366 | 3 | 0 | 2026 | 365 of 365 |
 | Metropolitanate of Montenegro and the Littoral (`montenegro`) | `julian`, keeps `serbian` | 360 | 2 | 0 | — | 359 of 365 |
 | Romanian Orthodox Church (`romanian`) | `revised_julian` | 366 | 3 | 6 | 2026 | 365 of 365 |
@@ -105,65 +106,77 @@ None.
 
 | Record | ro | en |
 | --- | --- | --- |
+| `persons/aaron-2` | ✓ | — |
+| `persons/aaron-of-caerleon-in-anglia` | ✓ | — |
+| `persons/aaron-of-in` | ✓ | — |
+| `persons/aaron-the-binecredincios` | ✓ | — |
+| `persons/abban-of-kilabban-in-irlanda` | ✓ | — |
+| `persons/abdon` | ✓ | — |
+| `persons/abdul` | ✓ | — |
+| `persons/abel-of-reims` | ✓ | — |
+| `persons/abel` | ✓ | — |
+| `persons/abelard-of-belgia` | ✓ | — |
+| `persons/abiat` | ✓ | — |
+| `persons/abiathar-of-mtskheta` | ✓ | — |
 | `persons/abibos` | — | — |
 | `persons/abraham-2` | — | ✓ |
-| `persons/agapite-deacon` | — | — |
-| `persons/aglaida-of-rome` | — | — |
-| `persons/agni` | — | — |
-| `persons/ahijah-the-prophet` | — | ✓ |
-| `persons/aithalas-of-egypt` | — | ✓ |
-| `persons/akepsimas-2` | — | ✓ |
-| `persons/akepsimas-the-hermit-of-cyrrhus-in-syria` | — | ✓ |
-| `persons/akeusime` | — | — |
-| `persons/akia` | — | — |
-| `persons/akindine` | — | — |
-| `persons/ala` | — | — |
-| `persons/aleutina` | — | — |
-| `persons/alexander-2` | — | — |
-| `persons/alexander-bishop` | — | — |
-| `persons/alexander-of-adrianopolis` | — | ✓ |
-| `persons/alexander-prince` | — | — |
-| `persons/alphaeus-of-caesarea` | — | ✓ |
-| `persons/alvip-stylite` | — | — |
-| `persons/ambros-confessor-catholicos` | — | — |
-| `persons/amona` | — | — |
-| `persons/ananias-of-persia` | — | ✓ |
-| `persons/anastasius-martyr` | — | — |
-| `persons/anatolia` | — | — |
-| `persons/andrew-4` | — | — |
-| `persons/andrew-the-fool-for-christ-at-constantinople` | — | ✓ |
-| `persons/angelar` | — | — |
-| `persons/angelos-of-chios` | — | ✓ |
-| `persons/animaisa` | — | — |
-| `persons/anna-4` | — | ✓ |
-| `persons/anna-5` | — | — |
-| `persons/anna-coptic` | — | ✓ |
-| `persons/anthony-4` | — | — |
-| `persons/anti-of-rome` | — | — |
-| `persons/anton-ii-catholicos` | — | — |
-| `persons/antoninus-and-forty-children-converted-by-their` | — | ✓ |
-| `persons/apelles` | — | — |
-| `persons/apfia` | — | — |
-| `persons/ares-in-cilicia` | — | ✓ |
+| `persons/abria-of-galia` | ✓ | — |
+| `persons/abudantie` | ✓ | — |
+| `persons/abundie-copistul-of-roma` | ✓ | — |
+| `persons/abundie-of-cordoba-in-spania` | ✓ | — |
+| `persons/abundie` | ✓ | — |
+| `persons/acachie-of-amida` | ✓ | — |
+| `persons/acachie-of-fenicia` | ✓ | — |
+| `persons/acachie-pantofarul` | ✓ | — |
+| `persons/acachie-preotul-of-armenia` | ✓ | — |
+| `persons/acachie` | ✓ | — |
+| `persons/acaciu` | ✓ | — |
+| `persons/acca-of-in` | ✓ | — |
+| `persons/aceolus` | ✓ | — |
+| `persons/achardie` | ✓ | — |
+| `persons/achepsima` | ✓ | — |
+| `persons/acheric` | ✓ | — |
+| `persons/achilea` | ✓ | — |
+| `persons/achilin-preotul` | ✓ | — |
+| `persons/achilin` | ✓ | — |
+| `persons/achilina-of-tesalonic` | ✓ | — |
+| `persons/achilinie` | ✓ | — |
+| `persons/achindin-2` | ✓ | — |
+| `persons/achindin-3` | ✓ | — |
+| `persons/acisclus` | ✓ | — |
+| `persons/acius` | ✓ | — |
+| `persons/acolut-of-hermopolis-in-egipt` | ✓ | — |
 
-… and 303 more.
+… and 7632 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3840 · `en`: 1 of 3840.
+Lives written so far: `ro`: 1 of 10520 · `en`: 1 of 10520.
 
 | Saint | ro | en |
 | --- | --- | --- |
+| Sf. și Drept. Preot Aaron | — | — |
+| Sf. Mc. Aaron din Caerleon în Anglia | — | — |
+| Sf. Ier. Aaron, episcop în Franța | — | — |
+| Dreptul Aaron cel binecredincios, fratele Sfântului Prooroc Moise | — | — |
 | Righteous Aaron | — | — |
 | Saint Aba-Hour | — | — |
 | St. Abahor (Pihour) St. Bisoura (Pisoura) and their Mother Ampira (Asra) | — | — |
 | Saint Abakragoun | — | — |
 | Saint Abaskhiroun the Soldier | — | — |
+| Sf. Cuv. Abban din Kilabban în Irlanda | — | — |
 | Martyr Abdias (Abidas) of Persia | — | — |
 | Martyr Abdicius, Deacons, of Persia | — | — |
+| Sf. Mc. Abdon | — | — |
+| Sf. Mc. Abdul | — | — |
 | Saint Abe-Fam, the Soldier (St. Phoebammon) | — | — |
+| Sf. Ier. Abel, arhiepiscop de Reims în Franța | — | — |
+| Dreptul Abel, fiul lui Adam | — | — |
+| Sf. Cuv. Abelard, stareț din Belgia | — | — |
 | Martyr Abercius | — | — |
 | Saint Abgar, First Martyr of the Church and our first king believing in Christ | — | — |
+| Sf. Mc. și Fecioară Abiat | — | — |
+| Sf. Abiathar de la Mtskheta | — | — |
 | Saint Abibas | — | — |
 | abibos | — | — |
 | Hieromartyr Abibus, Bishop of Nekresi in Georgia | — | — |
@@ -182,17 +195,5 @@ Lives written so far: `ro`: 1 of 3840 · `en`: 1 of 3840.
 | Hieromartyr Abramius, Bishop of Arbela in Assyria | — | — |
 | Venerable Abramius of Galich or Chukhloma Lake, disciple of Venerable Sergius of Radonezh | — | — |
 | Venerable Abramius, Abbot of Mirozh, Pskov | — | — |
-| Venerable Abramius, Archimandrite of Rostov | — | — |
-| Venerable Abramius the lover-of-labor of the Kiev Near Caves | — | — |
-| Venerable Abramius the Recluse, and his niece, Blessed Mary, of Mesopotamia | — | — |
-| Venerable Abramius the Wonderworker, Archimandrite of Smolensk | — | — |
-| Pope Abriamus (Primus), Fifth Patriarch of Alexandria | — | — |
-| Martyr Acacius of Apamea | — | — |
-| Saint Acacius, Patriarch of Constantinople | — | — |
-| Saint Acacius, Bishop of Jerusalem | — | — |
-| Venerable Acacius of Sinai, who is mentioned in the Ladder | — | — |
-| Martyr Acacius the Centurion at Byzantium | — | — |
-| Saint Acacius the Confessor | — | — |
-| Venerable Acacius the Younger of Mount Athos | — | — |
 
-… and 3799 more.
+… and 10479 more.
