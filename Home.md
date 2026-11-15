@@ -11,7 +11,7 @@
 | --- | --- |
 | Saints, the Theotokos and angels | 3680 |
 | Groups of saints | 354 |
-| Commemorations | 4586 |
+| Commemorations | 4511 |
 | Places | 27 |
 | Hymns | 2 |
 | Sources | 11 |

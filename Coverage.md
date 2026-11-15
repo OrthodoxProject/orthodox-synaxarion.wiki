@@ -6,9 +6,9 @@ How much of the data exists, in which languages, and what is still missing. Ever
 | --- | --- | --- | --- | --- |
 | persons | 3680 | 3680 | 0 | 0 |
 | groups | 354 | 354 | 0 | 0 |
-| commemorations | 4586 | 4586 | 0 | 0 |
+| commemorations | 4511 | 4511 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
-| icons | 306 | 306 | 0 | 0 |
+| icons | 237 | 237 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
 | sources | 11 | 11 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 |
@@ -21,15 +21,15 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | persons | 3680 | 3585 | 3680 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 354 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 0 |
-| commemorations | 4586 | 955 | 958 | 0 | 3 | 0 | 0 | 5 | 8 |
+| commemorations | 4511 | 880 | 883 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| icons | 306 | 306 | 306 | 0 | 0 | 0 | 0 | 1 | 0 |
+| icons | 237 | 237 | 237 | 0 | 0 | 0 | 0 | 1 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 3944 (`ro`: 3092 · `en`: 852).
+Machine translations waiting for review, shown on the website with a notice: 3655 (`ro`: 2945 · `en`: 710).
 
 ## Calendars in 2026
 
@@ -38,11 +38,11 @@ Machine translations waiting for review, shown on the website with a notice: 394
 | Armenian Apostolic Church (`armenian`) | `gregorian` | 0 | 146 | 0 | — | 0 of 365 |
 | Assyrian Church of the East (`assyrian`) | `gregorian` | 0 | 0 | 0 | — | 0 of 365 |
 | Coptic Orthodox Church (`coptic`) | `coptic` | 365 | 1 | 0 | — | 365 of 365 |
-| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 359 | 2 | 0 | — | 358 of 365 |
+| Ecumenical Patriarchate of Constantinople (`ecumenical`) | `revised_julian` | 360 | 2 | 0 | — | 359 of 365 |
 | Church of Greece (`greece`) | `revised_julian` | 0 | 0 | 0 | — | 0 of 365 |
 | Romanian Orthodox Church (`romanian`) | `revised_julian` | 366 | 3 | 6 | 2026 | 365 of 365 |
 | Russian Orthodox Church (`russian`) | `julian` | 366 | 2 | 0 | — | 365 of 365 |
-| Serbian Orthodox Church (`serbian`) | `julian` | 358 | 2 | 0 | — | 357 of 365 |
+| Serbian Orthodox Church (`serbian`) | `julian` | 360 | 2 | 0 | — | 359 of 365 |
 
 ## What is missing
 
