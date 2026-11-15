@@ -4,7 +4,7 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 3680 | 3680 | 0 | 0 |
+| persons | 3635 | 3635 | 0 | 0 |
 | groups | 354 | 354 | 0 | 0 |
 | commemorations | 4511 | 4511 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
@@ -19,7 +19,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | el | grc | hy | ru | sr-Cyrl |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 3680 | 3585 | 3680 | 0 | 2 | 0 | 1 | 1 | 3 |
+| persons | 3635 | 3549 | 3635 | 0 | 2 | 0 | 1 | 1 | 3 |
 | groups | 354 | 348 | 354 | 0 | 0 | 0 | 0 | 0 | 0 |
 | commemorations | 4511 | 880 | 883 | 0 | 3 | 0 | 0 | 5 | 8 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 8 | 8 | 8 | 1 | 2 | 0 | 1 | 1 | 1 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 3655 (`ro`: 2945 · `en`: 710).
+Machine translations waiting for review, shown on the website with a notice: 3624 (`ro`: 2914 · `en`: 710).
 
 ## Calendars in 2026
 
@@ -106,8 +106,6 @@ None.
 | `persons/alexander-of-adrianopolis` | — | ✓ |
 | `persons/alphaeus-of-caesarea` | — | ✓ |
 | `persons/ananias-of-persia` | — | ✓ |
-| `persons/anastasius-the-fuller-at-salona-in-dalmatia` | — | ✓ |
-| `persons/andrew-3` | — | ✓ |
 | `persons/andrew-the-fool-for-christ-at-constantinople` | — | ✓ |
 | `persons/angelos-of-chios` | — | ✓ |
 | `persons/anna-4` | — | ✓ |
@@ -115,7 +113,6 @@ None.
 | `persons/antoninus-and-forty-children-converted-by-their` | — | ✓ |
 | `persons/ares-in-cilicia` | — | ✓ |
 | `persons/arsenius-of-latros` | — | ✓ |
-| `persons/athanasius-the-younger-of-constantinople` | — | ✓ |
 | `persons/athenodorus-of-mesopotamia` | — | ✓ |
 | `persons/auctus` | — | ✓ |
 | `persons/benjamin-the-deacon-of-persia` | — | ✓ |
@@ -138,12 +135,15 @@ None.
 | `persons/gaius-3` | — | ✓ |
 | `persons/gaius-the-apostle` | — | ✓ |
 | `persons/gemellus-of-paphlagonia` | — | ✓ |
+| `persons/glyceria` | — | ✓ |
+| `persons/gregory-domesticus-of-the-great-lavra` | — | ✓ |
+| `persons/heraclius-2` | — | ✓ |
 
-… and 65 more.
+… and 56 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 3680 · `en`: 1 of 3680.
+Lives written so far: `ro`: 1 of 3635 · `en`: 1 of 3635.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -188,4 +188,4 @@ Lives written so far: `ro`: 1 of 3680 · `en`: 1 of 3680.
 | Venerable Acacius the Younger of Mount Athos | — | — |
 | New Martyr Acacius, Martyr of Mount Athos | — | — |
 
-… and 3639 more.
+… and 3594 more.
