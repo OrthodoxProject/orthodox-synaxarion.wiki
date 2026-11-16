@@ -4,13 +4,13 @@ How much of the data exists, in which languages, and what is still missing. Ever
 
 | Collection | Records | draft | review | approved |
 | --- | --- | --- | --- | --- |
-| persons | 10520 | 10520 | 0 | 0 |
+| persons | 10587 | 10587 | 0 | 0 |
 | groups | 866 | 866 | 0 | 0 |
-| commemorations | 9557 | 9557 | 0 | 0 |
+| commemorations | 9624 | 9624 | 0 | 0 |
 | places | 27 | 27 | 0 | 0 |
 | icons | 274 | 274 | 0 | 0 |
 | hymns | 2 | 2 | 0 | 0 |
-| sources | 13 | 13 | 0 | 0 |
+| sources | 14 | 14 | 0 | 0 |
 | media | 0 | 0 | 0 | 0 |
 
 ## Languages
@@ -19,9 +19,9 @@ Locale files per language. Long texts are the Markdown lives and stories.
 
 | Collection | Records | ro | en | ar | bg | el | grc | hy | ka | ru | sr-Cyrl | uk |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| persons | 10520 | 10218 | 3624 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
-| groups | 866 | 829 | 354 | 0 | 0 | 0 | 0 | 0 | 31 | 0 | 0 | 0 |
-| commemorations | 9557 | 2000 | 885 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
+| persons | 10587 | 10285 | 3869 | 0 | 0 | 2 | 0 | 1 | 216 | 1 | 3 | 0 |
+| groups | 866 | 829 | 367 | 0 | 0 | 0 | 0 | 0 | 31 | 0 | 0 | 0 |
+| commemorations | 9624 | 2007 | 919 | 0 | 0 | 3 | 0 | 0 | 30 | 5 | 8 | 0 |
 | places | 27 | 27 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | icons | 274 | 274 | 237 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | hymns | 2 | 2 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@ Locale files per language. Long texts are the Markdown lives and stories.
 | traditions | 16 | 16 | 16 | 1 | 1 | 3 | 0 | 1 | 1 | 1 | 2 | 2 |
 | long texts |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Machine translations waiting for review, shown on the website with a notice: 3597 (`ro`: 2904 · `en`: 693).
+Machine translations waiting for review, shown on the website with a notice: 3888 (`ro`: 2904 · `en`: 984).
 
 ## Calendars in 2026
 
@@ -130,7 +130,6 @@ None.
 | `persons/acachie-pantofarul` | ✓ | — |
 | `persons/acachie-preotul-of-armenia` | ✓ | — |
 | `persons/acachie` | ✓ | — |
-| `persons/acaciu` | ✓ | — |
 | `persons/acca-of-in` | ✓ | — |
 | `persons/aceolus` | ✓ | — |
 | `persons/achardie` | ✓ | — |
@@ -145,13 +144,14 @@ None.
 | `persons/achindin-3` | ✓ | — |
 | `persons/acisclus` | ✓ | — |
 | `persons/acius` | ✓ | — |
-| `persons/acolut-of-hermopolis-in-egipt` | ✓ | — |
+| `persons/acolut-of-hermopolis` | ✓ | — |
+| `persons/acreta` | ✓ | — |
 
-… and 7632 more.
+… and 7441 more.
 
 ### Saints without a long life
 
-Lives written so far: `ro`: 1 of 10520 · `en`: 1 of 10520.
+Lives written so far: `ro`: 1 of 10587 · `en`: 1 of 10587.
 
 | Saint | ro | en |
 | --- | --- | --- |
@@ -196,4 +196,4 @@ Lives written so far: `ro`: 1 of 10520 · `en`: 1 of 10520.
 | Venerable Abramius of Galich or Chukhloma Lake, disciple of Venerable Sergius of Radonezh | — | — |
 | Venerable Abramius, Abbot of Mirozh, Pskov | — | — |
 
-… and 10479 more.
+… and 10546 more.
